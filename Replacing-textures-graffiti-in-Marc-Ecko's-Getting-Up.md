@@ -10,7 +10,6 @@ Click in the tree to navigate the textures
 
 `.st` texture files can be exported to DDS, PNG, JPEG, BMP or GIF by using the Export button.
 
-### Replacing textures
 Once you know which texture you want to replace, follow these steps:
 
 1. Export the texture to a DDS file
